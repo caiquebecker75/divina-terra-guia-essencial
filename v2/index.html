@@ -673,6 +673,26 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
 #ix .cols{grid-template-columns:repeat(4,1fr)!important;gap:28px!important}
 #ix .ixi{padding:12px 16px!important}
 
+
+.nv .rgL{position:absolute;left:80px;top:268px;width:600px;display:flex;flex-direction:column;gap:16px}
+.nv .rgL .scale{display:grid;grid-template-columns:37% 43% 20%;margin-bottom:8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--amber-x)}
+.nv .rgL .scale span{border-bottom:2px solid currentColor;padding-bottom:6px}
+.nv .rgL .scale span:nth-child(2){color:var(--ink3)}
+.nv .rgL img.big{width:600px;display:block;filter:drop-shadow(0 10px 16px rgba(71,50,37,.2))}
+.nv .spec3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.nv .spec3 div{background:var(--papel);border-radius:16px;padding:12px 14px}
+.nv .spec3 b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--amber-x)}
+.nv .spec3 span{display:block;font-size:14px;font-weight:300;line-height:1.35;color:var(--ink);margin-top:3px}
+.nv .rgL .shot{position:relative;width:600px;height:250px;border-radius:20px;overflow:hidden}
+.nv .rgL .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;display:block}
+.nv .rgL .shot .vtag{position:absolute;left:14px;top:12px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:7px 12px;border-radius:100px;background:var(--amber);color:var(--ink)}
+.nv .rgR{position:absolute;left:720px;top:112px;width:800px;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.nv .rwp{display:none;width:800px;flex-direction:column;gap:8px}
+.nv .rwp.on{display:flex;animation:fadein .4s var(--ease) both}
+.nv .rr{display:flex;gap:16px;align-items:center;background:var(--papel);border-radius:14px;padding:8px 14px 8px 8px}
+.nv .rr img{flex:0 0 270px;width:270px;display:block}
+.nv .rr b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nv .rr span{display:block;font-size:13.5px;font-weight:300;line-height:1.35;color:var(--ink2);margin-top:2px}
 </style>
 </head>
 <body>
@@ -847,7 +867,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
   <span class="nvtag">Novo na v2</span>
   <div class="sx eyebrow">06 · Onde estamos</div>
   <div class="title rv"><h2 class="h">Da estratégia <b>à gôndola</b></h2><p class="small">O que já construímos juntos e o que esta etapa entrega: o sistema visual que faz a loja falar a língua da estratégia.</p></div>
-  <div class="tl"><div class="tn done rv" style="--d:1"><span class="dot"><svg><use href="#i-book"/></svg></span><small>Setembro 2026</small><h4>Proposta</h4><p>Divina Navegação: sistema de 7 componentes e método em 7 fases.</p></div><div class="tn done rv" style="--d:2"><span class="dot"><svg><use href="#i-tree"/></svg></span><small>Novembro 2026</small><h4>Book da estratégia</h4><p>Árvore de categorias, setores e regras de comunicação por setor.</p></div><div class="tn done rv" style="--d:3"><span class="dot"><svg><use href="#i-list"/></svg></span><small>13 de novembro</small><h4>Devolutiva da rede</h4><p>Revisão de categorias, formatos de loja e clareza dos setores.</p></div><div class="tn now rv" style="--d:4"><span class="dot"><svg><use href="#i-sign"/></svg></span><small>Hoje</small><h4>Sistema visual</h4><p>Mundos de cor, artes das três peças e a gôndola de Pinheiros em 3D.</p></div><div class="tn next rv" style="--d:5"><span class="dot"><svg><use href="#i-store"/></svg></span><small>Próximo</small><h4>Loja piloto</h4><p>Replicar para todos os setores e implantar em Pinheiros.</p></div></div>
+  <div class="tl"><div class="tn done rv" style="--d:1"><span class="dot"><svg><use href="#i-book"/></svg></span><small>Setembro 2026</small><h4>Proposta</h4><p>Divina Navegação: sistema de 7 componentes e método em 7 fases.</p></div><div class="tn done rv" style="--d:2"><span class="dot"><svg><use href="#i-tree"/></svg></span><small>Novembro 2026</small><h4>Book da estratégia</h4><p>Árvore de categorias, setores e regras de comunicação por setor.</p></div><div class="tn done rv" style="--d:3"><span class="dot"><svg><use href="#i-list"/></svg></span><small>13 de novembro</small><h4>Devolutiva da rede</h4><p>Revisão de categorias, formatos de loja e clareza dos setores.</p></div><div class="tn now rv" style="--d:4"><span class="dot"><svg><use href="#i-sign"/></svg></span><small>Hoje</small><h4>Sistema visual</h4><p>Mundos de cor, testeiras, réguas por subcategoria e a gôndola de Pinheiros em 3D.</p></div><div class="tn next rv" style="--d:5"><span class="dot"><svg><use href="#i-store"/></svg></span><small>Próximo</small><h4>Loja piloto</h4><p>Replicar para todos os setores e implantar em Pinheiros.</p></div></div>
   <div class="phs rv" style="--d:6"><span class="caps">As 7 fases da proposta</span><div class="phrow"><div class="ph7 done" style="background:#5C4331"><b>1</b><span>Imersão e diagnóstico</span></div><div class="ph7 done" style="background:#6B4E37"><b>2</b><span>Estratégia</span></div><div class="ph7 here" style="background:#7D5B3A"><em>Estamos aqui</em><b>3</b><span>Desenvolvimento</span></div><div class="ph7" style="background:#94683A"><b>4</b><span>Piloto</span></div><div class="ph7" style="background:#AD7736"><b>5</b><span>Validação</span></div><div class="ph7 lt" style="background:#C98A34"><b>6</b><span>Manualização</span></div><div class="ph7 lt" style="background:#DE9835"><b>7</b><span>Escala</span></div></div></div>
  </section>
 
@@ -855,7 +875,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
   <span class="nvtag">Novo na v2</span>
   <div class="sx eyebrow">07 · Devolutiva de 13 de novembro</div>
   <div class="title rv"><h2 class="h">Vocês pediram. <b>A sinalização responde</b></h2><p class="small">A devolutiva pediu clareza na identificação dos setores. Cada ajuste de categoria virou uma decisão visível na loja.</p></div>
-  <div class="dv"><div class="dc rv" style="--d:1"><div class="tg"><span>Item 2.1</span><em class="cr">Crítica</em></div><h4>“Separar Kids e Peso em duas categorias.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#596D49"></span>Kids vai para Dia a Dia. <span class="w" style="background:#7C381F"></span>Peso &amp; Composição fica em Performance. Cada um com testeira própria.</p></div></div><div class="dc rv" style="--d:2"><div class="tg"><span>Item 2.3</span><em class="">Alta</em></div><h4>“Organizar as proteínas pela lógica de busca do consumidor.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p>Uma testeira Proteínas e réguas por tipo: whey, isolado, beef, vegetal e sachês. A proteína vegana fica junto das outras opções.</p></div></div><div class="dc rv" style="--d:3"><div class="tg"><span>Item 2.4</span><em class="">Alta</em></div><h4>“Manter os ômegas próximos das vitaminas.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#A9C094"></span>Ômegas e Vitaminas &amp; Minerais no mesmo mundo, Bem-estar, lado a lado na parede.</p></div></div><div class="dc rv" style="--d:4"><div class="tg"><span>Item 2.6</span><em class="">Alta</em></div><h4>“Dar a barras e snacks uma área própria.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#596D49"></span>Barras &amp; Snacks vira setor do mundo Dia a Dia, com testeira, régua e stopper próprios.</p></div></div><div class="dc rv" style="--d:5"><div class="tg"><span>Item 4.1</span><em class="cr">Crítica</em></div><h4>“Servir lojas pequenas, médias e grandes, sem reforma.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p>Testeira modular: 90 cm por módulo, abre para 180 cm com as expansões. Apoiada no móvel que a loja já tem.</p></div></div><div class="dc rv" style="--d:6"><div class="tg"><span>Item 4.5</span><em class="">Alta</em></div><h4>“Mais visibilidade para o granel, sem obra.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#AC834C"></span>Granel ganha cor de mundo, testeira e stopper de convite: “Prove! Depois leve.”</p></div></div></div>
+  <div class="dv"><div class="dc rv" style="--d:1"><div class="tg"><span>Item 2.1</span><em class="cr">Crítica</em></div><h4>“Separar Kids e Peso em duas categorias.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#A9C094"></span>Kids ganha régua própria em Vitaminas &amp; Minerais. <span class="w" style="background:#7C381F"></span>Composição &amp; Peso vira setor de Performance.</p></div></div><div class="dc rv" style="--d:2"><div class="tg"><span>Item 2.3</span><em class="">Alta</em></div><h4>“Organizar as proteínas pela lógica de busca do consumidor.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p>Réguas por tipo e por marca: o whey de cada marca, as monodoses num módulo só e as proteínas veganas com régua própria.</p></div></div><div class="dc rv" style="--d:3"><div class="tg"><span>Item 2.4</span><em class="">Alta</em></div><h4>“Manter os ômegas próximos das vitaminas.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#A9C094"></span>Ômegas e Vitaminas &amp; Minerais no mesmo mundo, Bem-estar, lado a lado na parede.</p></div></div><div class="dc rv" style="--d:4"><div class="tg"><span>Item 2.6</span><em class="">Alta</em></div><h4>“Dar a barras e snacks uma área própria.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#596D49"></span>Barras &amp; Snacks e Snacks Proteicos viram setores do mundo Dia a Dia, com réguas próprias.</p></div></div><div class="dc rv" style="--d:5"><div class="tg"><span>Item 4.1</span><em class="cr">Crítica</em></div><h4>“Servir lojas pequenas, médias e grandes, sem reforma.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p>Testeira modular: 90 cm por módulo, abre para 180 cm com as expansões. Apoiada no móvel que a loja já tem.</p></div></div><div class="dc rv" style="--d:6"><div class="tg"><span>Item 4.5</span><em class="">Alta</em></div><h4>“Mais visibilidade para o granel, sem obra.”</h4><div class="ans"><svg><use href="#i-ok"/></svg><p><span class="w" style="background:#AC834C"></span>Granel ganha cor de mundo e testeira própria, que se vê de longe na loja.</p></div></div></div>
  </section>
 
  <section class="slide t-terra nv n4" data-t="Mundos de cor">
@@ -863,9 +883,9 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
   <svg class="pat" style="left:0;top:0;width:100%;height:100%;opacity:.06"><rect width="100%" height="100%" fill="url(#petG)"/></svg>
   <div class="sx eyebrow">08 · Gerenciamento por categoria</div>
   <div class="title rv"><h2 class="h">Cor é mundo. <b>Placa é decisão</b></h2><p class="small">A estratégia organizou a loja em quatro motores. Na gôndola, eles viram quatro mundos de cor, com nomes que o shopper entende de primeira.</p></div>
-  <div class="mp"><svg class="lk rv" style="--d:2"><path d="M262 98 C 320 98, 320 37, 372 37" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="37" r="4" fill="#DE9835"/><path d="M262 98 C 320 98, 320 141, 372 141" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="141" r="4" fill="#DE9835"/><path d="M262 245 C 320 245, 320 245, 372 245" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="245" r="4" fill="#DE9835"/><path d="M262 311 C 320 311, 320 331, 372 331" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="331" r="4" fill="#DE9835"/><path d="M262 351 C 320 351, 320 331, 372 331" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="331" r="4" fill="#DE9835"/></svg><div class="mot rv" style="--d:1;top:0px;height:196px"><small>Motor</small><b>Cuidar</b></div><div class="mot rv" style="--d:1;top:208px;height:74px"><small>Motor</small><b>Abastecer</b></div><div class="mot rv" style="--d:1;top:294px;height:34px"><b>Granel</b></div><div class="mot rv" style="--d:1;top:334px;height:34px"><b>Celebrar</b></div><div class="wr rv" style="--d:2;top:0px;height:74px;--w:#7C381F;--wi:#FFFFFF"><div class="wb"><b>Performance</b><span>Chocolate · #7C381F</span></div><div class="wq">Treino e resultado</div><div class="ws"><span>Proteínas</span><span>Creatina</span><span>Pré, Durante e Pós-treino</span><span>Peso &amp; Composição</span></div></div><div class="wr rv" style="--d:3;top:86px;height:110px;--w:#A9C094;--wi:#2B3A24"><div class="wb"><b>Bem-estar</b><span>Matcha · #A9C094</span></div><div class="wq">Saúde e rotina de cuidado</div><div class="ws"><span>Colágeno &amp; Beleza</span><span>Vitaminas &amp; Minerais</span><span>Ômegas</span><span>Intestino</span><span>Imunidade</span><span>Fases da Vida</span><span>Calma &amp; Foco</span></div></div><div class="wr rv" style="--d:4;top:208px;height:74px;--w:#596D49;--wi:#FFFFFF"><div class="wb"><b>Dia a Dia</b><span>Oliva · #596D49</span></div><div class="wq">A compra de toda semana</div><div class="ws"><span>Chás</span><span>Kids</span><span>Barras &amp; Snacks</span><span>Sem Glúten</span></div></div><div class="wr rv" style="--d:5;top:294px;height:74px;--w:#AC834C;--wi:#FFFFFF"><div class="wb"><b>Empório</b><span>Capuccino · #AC834C</span></div><div class="wq">Granel, mesa e presente</div><div class="ws"><span>Granel</span><span>Empório</span></div></div></div>
+  <div class="mp"><svg class="lk rv" style="--d:2"><path d="M262 98 C 320 98, 320 48, 372 48" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="48" r="4" fill="#DE9835"/><path d="M262 98 C 320 98, 320 150, 372 150" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="150" r="4" fill="#DE9835"/><path d="M262 245 C 320 245, 320 245, 372 245" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="245" r="4" fill="#DE9835"/><path d="M262 311 C 320 311, 320 331, 372 331" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="331" r="4" fill="#DE9835"/><path d="M262 351 C 320 351, 320 331, 372 331" fill="none" stroke="#DE9835" stroke-width="2" stroke-dasharray="5 6"/><circle cx="372" cy="331" r="4" fill="#DE9835"/></svg><div class="mot rv" style="--d:1;top:0px;height:196px"><small>Motor</small><b>Cuidar</b></div><div class="mot rv" style="--d:1;top:208px;height:74px"><small>Motor</small><b>Abastecer</b></div><div class="mot rv" style="--d:1;top:294px;height:34px"><b>Granel</b></div><div class="mot rv" style="--d:1;top:334px;height:34px"><b>Celebrar</b></div><div class="wr rv" style="--d:2;top:0px;height:96px;--w:#7C381F;--wi:#FFFFFF"><div class="wb"><b>Performance</b><span>Chocolate · #7C381F</span></div><div class="wq">Treino e resultado</div><div class="ws"><span>Proteínas</span><span>Creatina</span><span>Monodoses</span><span>Proteínas Veganas</span><span>Pré, Durante &amp; Pós</span><span>Composição &amp; Peso</span><span>Pontas de marca</span></div></div><div class="wr rv" style="--d:3;top:104px;height:92px;--w:#A9C094;--wi:#2B3A24"><div class="wb"><b>Bem-estar</b><span>Matcha · #A9C094</span></div><div class="wq">Saúde e rotina de cuidado</div><div class="ws"><span>Vitaminas &amp; Minerais</span><span>Ômegas</span><span>Colágeno &amp; Beleza</span><span>Imunidade</span><span>Intestino</span><span>Calma &amp; Foco</span></div></div><div class="wr rv" style="--d:4;top:208px;height:74px;--w:#596D49;--wi:#FFFFFF"><div class="wb"><b>Dia a Dia</b><span>Oliva · #596D49</span></div><div class="wq">A compra de toda semana</div><div class="ws"><span>Cafés Funcionais</span><span>Barras &amp; Snacks</span><span>Snacks Proteicos</span><span>Sem Glúten</span><span>Chás</span></div></div><div class="wr rv" style="--d:5;top:294px;height:74px;--w:#AC834C;--wi:#FFFFFF"><div class="wb"><b>Empório</b><span>Capuccino · #AC834C</span></div><div class="wq">Granel, mesa e presente</div><div class="ws"><span>Granel</span><span>Chocolate</span><span>Empório</span></div></div></div>
   <div class="mnote rv" style="--d:7">
-    <div><b>Por que Cuidar virou dois mundos.</b> São 11 dos 17 setores. Numa cor só, metade da loja ficaria igual. Treino e bem-estar são buscas diferentes, então ganham cores diferentes.</div>
+    <div><b>Por que Cuidar virou dois mundos.</b> Reúne mais da metade dos setores. Numa cor só, metade da loja ficaria igual. Treino e bem-estar são buscas diferentes, então ganham cores diferentes.</div>
     <div><b>Por que Granel e Celebrar viraram Empório.</b> As duas pontas da compra de mercearia falam com o mesmo shopper. A cor Capuccino une granel, mesa e presente.</div>
   </div>
  </section>
@@ -875,14 +895,13 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
   <svg class="pat" style="left:0;top:0;width:100%;height:150px;opacity:.14"><rect width="100%" height="100%" fill="url(#petG)"/></svg>
   <div class="sx eyebrow">09 · Como o shopper lê</div>
   <div class="pic rv" style="--d:1"><img src="img/3d-proteinas-calma-esq.jpg" alt="Gôndola sinalizada">
-    <span class="pinN" data-pin="1" style="left:66%;top:18%">1</span><span class="pinN" data-pin="2" style="left:36.5%;top:9%">2</span><span class="pinN" data-pin="3" style="left:19.5%;top:27%">3</span><span class="pinN" data-pin="4" style="left:85%;top:46.5%">4</span></div>
+    <span class="pinN" data-pin="1" style="left:67%;top:16.5%">1</span><span class="pinN" data-pin="2" style="left:38%;top:6.5%">2</span><span class="pinN" data-pin="3" style="left:19.5%;top:40%">3</span></div>
   <div class="col5">
-    <h2 class="h rv">Quatro níveis,<br><b>uma leitura</b></h2>
+    <h2 class="h rv">Três níveis,<br><b>uma leitura</b></h2>
     <div class="legend">
       <div class="lg rv ci" style="--d:2" data-hl="1"><i>1</i><div><b>Cor<em>da entrada</em></b><span>Em qual mundo estou. A faixa de cor no topo do móvel se vê de longe.</span></div></div>
       <div class="lg rv ci" style="--d:3" data-hl="2"><i>2</i><div><b>Testeira<em>a 8 m</em></b><span>Qual é o setor. Ícone e nome grandes, com o mundo escrito pequeno.</span></div></div>
-      <div class="lg rv ci" style="--d:4" data-hl="3"><i>3</i><div><b>Régua<em>na prateleira</em></b><span>Qual é a subcategoria, com o preço no lugar de sempre.</span></div></div>
-      <div class="lg rv ci" style="--d:5" data-hl="4"><i>4</i><div><b>Stopper<em>no corredor</em></b><span>O que escolher agora. Uma mensagem curta, perpendicular à gôndola.</span></div></div>
+      <div class="lg rv ci" style="--d:4" data-hl="3"><i>3</i><div><b>Régua<em>na prateleira</em></b><span>Qual é a subcategoria. Três por prateleira, com o preço no lugar de sempre.</span></div></div>
     </div>
   </div>
  </section>
@@ -897,57 +916,36 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
   <div class="leg6 legend rv" style="--d:3"><div class="lg ci" data-hl="t1"><i>1</i><div><b>Ícone do setor</b><span>Traço fino, igual em todos os setores.</span></div></div><div class="lg ci" data-hl="t2"><i>2</i><div><b>Mundo</b><span>Pequeno, no canto: demarca sem poluir.</span></div></div><div class="lg ci" data-hl="t3"><i>3</i><div><b>Nome do setor</b><span>Caixa alta, para ler a 8 m.</span></div></div><div class="lg ci" data-hl="t4"><i>4</i><div><b>Padrão da marca</b><span>Grafismo Divina Terra, tom sobre tom.</span></div></div><div class="lg ci" data-hl="t5"><i>5</i><div><b>Assinatura</b><span>Divina Terra, discreta.</span></div></div></div>
   <div class="exp rv" style="--d:4"><span class="caps">Expansiva · testeira aberta</span><img id="t6a" src="img/testeira-aberta-proteinas.png" alt="Testeira aberta">
     <div class="dim"><span>Expansão 45 × 15 · só cor</span><span>Testeira 90 × 18 cm</span><span>Expansão 45 × 15 · só cor</span></div>
-    <div class="spec" style="margin-top:16px"><span class="chip">PS 3 mm</span><span class="chip">Apoiada no tampo, com cantoneiras</span><span class="chip">Sem obra</span></div></div>
+    <div class="spec" style="margin-top:16px"><span class="chip">PVC expandido 3 mm</span><span class="chip">Suporte em L no tampo do móvel</span><span class="chip">Sem obra</span></div></div>
   <div class="mods rv" style="--d:5">
     <div class="md"><div class="ill"><i style="width:60%;margin:0 auto"></i><u><s></s></u></div><div><b>1 módulo · 90 cm</b><span>Só a testeira de 90 × 18 cm.</span></div></div>
     <div class="md"><div class="ill"><u><i class="e" style="flex:1"></i><i style="flex:2"></i><i class="e" style="flex:1"></i></u><u><s></s><s></s></u></div><div><b>2 módulos · 180 cm</b><span>Abre com as duas expansões de 45 cm, na cor do mundo.</span></div></div>
   </div>
  </section>
 
- <section class="slide nv n7" data-t="Régua">
-  <span class="nvtag">Novo na v2</span>
-  <div class="sx eyebrow">11 · Peça 2 · Régua de subcategoria</div>
-  <div class="title rv"><h2 class="h">Diz o que tem <b>em cada prateleira</b></h2><p class="small">Uma régua por prateleira, na canaleta que já existe. O bloco de cor repete o setor da testeira e o resto fica claro para a subcategoria e o preço.</p></div>
-  <div class="rgs rv" style="--d:1">
-    <div class="scale"><span>30% · cor do mundo + setor</span><span>Subcategoria</span><span>Preço</span></div>
-    <img class="rv" style="--d:2" src="img/regua-proteinas.jpg" alt="Régua Proteínas"><img class="rv" style="--d:3" src="img/regua-calma-foco.jpg" alt="Régua Calma &amp; Foco"><img class="rv" style="--d:4" src="img/regua-chas.jpg" alt="Régua Chás"><img class="rv" style="--d:5" src="img/regua-granel.jpg" alt="Régua Granel">
-  </div>
-  <div class="rgc">
-    <div class="rv" style="--d:6"><b>90 × 4 cm</b><span>Encaixa na canaleta da borda de cada prateleira, módulo a módulo.</span></div>
-    <div class="rv" style="--d:7"><b>Uma subcategoria por prateleira</b><span>Whey, Isolado, Beef, Vegetal, Sachês: o shopper acha o tipo antes da marca.</span></div>
-    <div class="rv" style="--d:8"><b>Preço integrado</b><span>O espaço do preço faz parte da régua. A etiqueta continua onde o cliente já procura.</span></div>
-  </div>
- </section>
 
- <section class="slide t-areia nv n8" data-t="Stopper">
+ <section class="slide nv n7" data-t="Réguas">
   <span class="nvtag">Novo na v2</span>
-  <div class="sx eyebrow">12 · Peça 3 · Stopper</div>
-  <div class="title rv"><h2 class="h">Ajuda a escolher <b>na hora</b></h2></div>
-  <div class="stps"><div class="stp8 rv ci" style="--d:2"><div class="fl"><img src="img/stopper-proteinas.png" alt="Stopper Performance"><img class="bk" src="img/stopper-verso-proteinas.png" alt="Verso"></div><b>Performance</b><span>em Proteínas</span></div><div class="stp8 rv ci" style="--d:3"><div class="fl"><img src="img/stopper-calma-foco.png" alt="Stopper Bem-estar"><img class="bk" src="img/stopper-verso-calma-foco.png" alt="Verso"></div><b>Bem-estar</b><span>em Calma &amp; Foco</span></div><div class="stp8 rv ci" style="--d:4"><div class="fl"><img src="img/stopper-chas.png" alt="Stopper Dia a Dia"><img class="bk" src="img/stopper-verso-chas.png" alt="Verso"></div><b>Dia a Dia</b><span>em Chás</span></div><div class="stp8 rv ci" style="--d:5"><div class="fl"><img src="img/stopper-granel.png" alt="Stopper Empório"><img class="bk" src="img/stopper-verso-granel.png" alt="Verso"></div><b>Empório</b><span>em Granel</span></div></div>
-  <div class="flip rv" style="--d:7">Passe o mouse para ver o verso</div>
-  <div class="col8">
-    <div class="shot rv" style="--d:2"><img src="img/det-stopper-proteinas.jpg" alt="Stopper aplicado"></div>
-    <div class="legend">
-      <div class="lg rv" style="--d:3"><i>1</i><div><b>Mundo no topo</b><span>Ícone e nome do mundo, na cor dele. Um stopper por mundo.</span></div></div>
-      <div class="lg rv" style="--d:4"><i>2</i><div><b>Uma mensagem</b><span>Frase curta em caixa alta e uma linha de apoio.</span></div></div>
-      <div class="lg rv" style="--d:5"><i>3</i><div><b>14 × 20 cm, faca especial</b><span>Aba clara que encaixa na coluna entre dois módulos. Dupla face: mensagem na frente, assinatura no verso.</span></div></div>
-      <div class="lg rv" style="--d:6"><i>4</i><div><b>Temporário</b><span>Troca com a campanha. Os textos passam pela validação regulatória da Divina Terra.</span></div></div>
+  <div class="sx eyebrow">11 · Peça 2 · Réguas de subcategoria</div>
+  <div class="title rv"><h2 class="h">Uma régua por <b>subcategoria</b></h2><p class="small" style="max-width:600px">Três réguas por prateleira, uma por subcategoria. O catálogo nasce da lista que a loja de Pinheiros montou: mais de 110 artes nos quatro mundos.</p></div>
+  <div class="rgL">
+    <div class="rv" style="--d:1"><div class="scale"><span>Setor na cor do mundo</span><span>Subcategoria</span><span>Preço</span></div>
+      <img class="big" src="img/r30-big.png" alt="Régua Proteínas · Whey Essential"></div>
+    <div class="spec3 rv" style="--d:2">
+      <div><b>30 × 4 cm</b><span>PS 1 mm, com aba de 4 cm dobrada sobre a prateleira</span></div>
+      <div><b>3 por prateleira</b><span>6 níveis por módulo; o 7º é estoque aéreo</span></div>
+      <div><b>Preço integrado</b><span>A etiqueta fica onde o cliente já procura</span></div>
     </div>
+    <div class="shot rv" style="--d:3"><img id="r3d" src="img/det-regua-proteinas.jpg" alt="Réguas aplicadas no 3D"><span class="vtag">3D · Pinheiros</span></div>
   </div>
+  <div class="rgR rv" style="--d:2"><div class="seg" id="segR"><button class="ci on" data-rw="performance">Performance</button><button class="ci" data-rw="bem-estar">Bem-estar</button><button class="ci" data-rw="dia-a-dia">Dia a Dia</button><button class="ci" data-rw="emporio">Empório</button></div><div class="rwp on" data-rwp="performance"><div class="rr"><img src="img/r30-performance-00.png" alt="Régua Creatina"><div><b>Creatina</b><span>Doses · Potes pequenos · Creatina em goma · Mais vendidas · Creatina · Mais opções</span></div></div><div class="rr"><img src="img/r30-performance-06.png" alt="Régua Proteínas"><div><b>Proteínas</b><span>Whey Essential · Whey True Source · Whey Puravida · Whey Equaliv · Whey Vitafor · Whey · Mais opções de whey · Café proteico</span></div></div><div class="rr"><img src="img/r30-performance-15.png" alt="Régua Monodoses"><div><b>Monodoses</b><span>De whey · Veganas · Colágeno · Beef · Prontas para beber</span></div></div><div class="rr"><img src="img/r30-performance-20.png" alt="Régua Composição &amp; Peso"><div><b>Composição &amp; Peso</b><span>Energia · Foco · TCM · Shakes · Peso · Metabolismo · Shakes Mahta</span></div></div><div class="rr"><img src="img/r30-performance-29.png" alt="Régua Pré, Durante &amp; Pós-treino"><div><b>Pré, Durante &amp; Pós-treino</b><span>Nitratos · Pré-treino · Pré-treino Dux · Carboidratos · Géis · Eletrólitos · Hidratação · Pós-treino · Aminoácidos · Acessórios</span></div></div><div class="rr"><img src="img/r30-performance-39.png" alt="Régua Proteínas Veganas"><div><b>Proteínas Veganas</b><span>Beef protein · Proteínas veganas · Proteína do colágeno · Mais proteínas veganas</span></div></div><div class="rr"><img src="img/r30-performance-42.png" alt="Régua Pontas de marca"><div><b>Pontas de marca</b><span>Essential · Vitafor: mais vendidos</span></div></div></div><div class="rwp" data-rwp="bem-estar"><div class="rr"><img src="img/r30-bem-estar-00.png" alt="Régua Vitaminas &amp; Minerais"><div><b>Vitaminas &amp; Minerais</b><span>Vitamina B · Vitamina C · Vitamina D · Multivitamínicos · Minerais · Kids</span></div></div><div class="rr"><img src="img/r30-bem-estar-06.png" alt="Régua Ômegas"><div><b>Ômegas</b><span>Ômega 3 · Coenzima Q10</span></div></div><div class="rr"><img src="img/r30-bem-estar-09.png" alt="Régua Colágeno &amp; Beleza"><div><b>Colágeno &amp; Beleza</b><span>Saúde do homem · Colágeno &amp; beleza · Colágeno articular · Saúde da mulher</span></div></div><div class="rr"><img src="img/r30-bem-estar-12.png" alt="Régua Imunidade"><div><b>Imunidade</b><span>NAC · Própolis · Colostro · Defesa · Antioxidante · Spirulina</span></div></div><div class="rr"><img src="img/r30-bem-estar-18.png" alt="Régua Intestino"><div><b>Intestino</b><span>Probióticos · Enzimas · Cúrcuma · Fibras · Glutamina · Colágeno para o intestino · Guardian</span></div></div><div class="rr"><img src="img/r30-bem-estar-25.png" alt="Régua Calma &amp; Foco"><div><b>Calma &amp; Foco</b><span>Sono · Magnésio · Gaba · Calma</span></div></div></div><div class="rwp" data-rwp="dia-a-dia"><div class="rr"><img src="img/r30-dia-a-dia-01.png" alt="Régua Cafés Funcionais"><div><b>Cafés Funcionais</b><span>Sublyme · Supercoffee em sachê · Lata 220 g · Lata 380 g · Supercoffee Protein · Ultracoffee</span></div></div><div class="rr"><img src="img/r30-dia-a-dia-06.png" alt="Régua Barras &amp; Snacks"><div><b>Barras &amp; Snacks</b><span>Barras proteicas · Mais barras</span></div></div><div class="rr"><img src="img/r30-dia-a-dia-08.png" alt="Régua Snacks Proteicos"><div><b>Snacks Proteicos</b><span>Snacks proteicos · Alfajor · Salgadinhos · Chips</span></div></div><div class="rr"><img src="img/r30-dia-a-dia-12.png" alt="Régua Sem Glúten"><div><b>Sem Glúten</b><span>Biscoitos · Torradas · Polvilho · Doces · Pães · Massas · Farinhas · Aveias · Creme condensado · Vegetais</span></div></div><div class="rr"><img src="img/r30-dia-a-dia-22.png" alt="Régua Chás"><div><b>Chás</b><span>Chás</span></div></div></div><div class="rwp" data-rwp="emporio"><div class="rr"><img src="img/r30-emporio-02.png" alt="Régua Chocolate"><div><b>Chocolate</b><span>Doces · Balas · Chocolate · Pastas · Creme</span></div></div><div class="rr"><img src="img/r30-emporio-05.png" alt="Régua Empório"><div><b>Empório</b><span>Granolas · Cereais · Mel · Bebidas · Vegetais · Temperos · Molhos · Óleos &amp; ghee · Adoçantes &amp; básicos · Snacks gourmet · Massas · Caldos · Presentes</span></div></div></div></div>
  </section>
 
- <section class="slide t-amber nv n9" data-t="Um sistema">
-  <span class="nvtag">Novo na v2</span>
-  <svg class="pat" style="left:0;top:0;width:100%;height:150px;opacity:.12"><rect width="100%" height="100%" fill="url(#petT)"/></svg>
-  <div class="sx eyebrow">13 · Um sistema, quatro mundos</div>
-  <div class="title rv"><h2 class="h">Muda a cor e o nome.<br><b>O resto não muda</b></h2></div>
-  <div class="fix rv" style="--d:1"><span class="m">Muda: cor · ícone · nome</span><span>Fixo: layout · tipografia · medidas</span></div>
-  <div class="kits"><div class="kit rv" style="--d:2"><div class="l"><span class="nm">Performance · Proteínas</span><img class="t" src="img/testeira-proteinas.jpg" alt=""><img class="r" src="img/regua-proteinas.jpg" alt=""></div><img class="s" src="img/stopper-proteinas.png" alt=""></div><div class="kit rv" style="--d:3"><div class="l"><span class="nm">Bem-estar · Calma &amp; Foco</span><img class="t" src="img/testeira-calma-foco.jpg" alt=""><img class="r" src="img/regua-calma-foco.jpg" alt=""></div><img class="s" src="img/stopper-calma-foco.png" alt=""></div><div class="kit rv" style="--d:4"><div class="l"><span class="nm">Dia a Dia · Chás</span><img class="t" src="img/testeira-chas.jpg" alt=""><img class="r" src="img/regua-chas.jpg" alt=""></div><img class="s" src="img/stopper-chas.png" alt=""></div><div class="kit rv" style="--d:5"><div class="l"><span class="nm">Empório · Granel</span><img class="t" src="img/testeira-granel.jpg" alt=""><img class="r" src="img/regua-granel.jpg" alt=""></div><img class="s" src="img/stopper-granel.png" alt=""></div></div>
- </section>
+
 
  <section class="slide nv n10" data-t="Foto × 3D">
   <span class="nvtag">Novo na v2</span>
-  <div class="sx eyebrow">14 · Aplicação em 3D · Loja Pinheiros</div>
+  <div class="sx eyebrow">12 · Aplicação em 3D · Loja Pinheiros</div>
   <div class="title rv"><h2 class="h">A loja real, <b>já sinalizada</b></h2><p class="small">Mesma gôndola, mesmo ângulo. Arraste a linha para comparar a foto da loja com o 3D.</p></div>
   <div class="cmp2 rv" style="--d:1" id="cmp2">
     <img src="img/foto-029.jpg" alt="Foto da loja de Pinheiros">
@@ -959,10 +957,11 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
     <div class="rv" style="--d:2"><span class="caps">Comparar</span>
       <div class="seg" id="cmp2Seg"><button class="ci" data-cmp2="100">Foto</button><button class="on ci" data-cmp2="50">Comparar</button><button class="ci" data-cmp2="0">3D</button></div></div>
     <div class="rv" style="--d:3"><span class="caps">Versão</span>
-      <div class="seg" id="v10Seg"><button class="on ci" data-v10="proteinas-calma">Proteínas + Calma &amp; Foco</button><button class="ci" data-v10="chas-granel">Chás + Granel</button></div></div>
+      <div class="seg" id="v10Seg"><button class="on ci" data-v10="proteinas-calma">Proteínas + Calma &amp; Foco</button><button class="ci" data-v10="chas-emporio">Chás + Empório</button></div></div>
     <ul class="chk rv" style="--d:4">
       <li><svg><use href="#i-ok"/></svg><span>Câmera do 3D calculada pela foto 029, com erro de até 2 px.</span></li>
-      <li><svg><use href="#i-ok"/></svg><span>4 módulos de 94 × 230 cm em madeira wengué, 10 prateleiras alinhadas.</span></li>
+      <li><svg><use href="#i-ok"/></svg><span>4 módulos de 94 × 230 cm: 6 níveis com réguas e o 7º de estoque aéreo.</span></li>
+      <li><svg><use href="#i-ok"/></svg><span>72 réguas por versão, 3 por prateleira, sem colisão entre peças.</span></li>
       <li><svg><use href="#i-ok"/></svg><span>Cor de cada mundo conferida por pixel no render.</span></li>
       <li><svg><use href="#i-ok"/></svg><span>Gôndola vazia, para ler só a sinalização.</span></li>
       <li class="todo"><svg><use href="#i-target"/></svg><span><b>A conferir na loja:</b> largura e altura reais do módulo.</span></li>
@@ -973,24 +972,24 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
  <section class="slide t-mata nv n11" data-t="Gôndola em 3D">
   <span class="nvtag">Novo na v2</span>
   <svg class="pat" style="left:0;top:0;width:100%;height:150px;opacity:.14"><rect width="100%" height="100%" fill="url(#petG)"/></svg>
-  <div class="sx eyebrow">15 · Gôndola em 3D</div>
+  <div class="sx eyebrow">13 · Gôndola em 3D</div>
   <div class="viewer rv" style="--d:1"><img id="v3" src="img/3d-proteinas-calma-esq.jpg" alt="Gôndola de Pinheiros em 3D"><span class="vtag">Loja Pinheiros · 3D</span></div>
   <div class="colC">
     <h2 class="h rv">Cada peça<br><b>no lugar certo</b></h2>
     <div class="rv" style="--d:1"><span class="caps">Versão</span>
-      <div class="seg segC" id="verSeg"><button class="on ci" data-ver="proteinas-calma">Proteínas + Calma &amp; Foco</button><button class="ci" data-ver="chas-granel">Chás + Granel</button></div></div>
+      <div class="seg segC" id="verSeg"><button class="on ci" data-ver="proteinas-calma">Proteínas + Calma &amp; Foco</button><button class="ci" data-ver="chas-emporio">Chás + Empório</button></div></div>
     <div class="rv" style="--d:2"><span class="caps">Gôndola</span>
       <div class="vgrid" id="vwSeg"><button class="ci" data-vw="frontal">Frontal</button><button class="ci" data-vw="dp">Ângulo da foto</button><button class="on ci" data-vw="esq">Lado esquerdo</button><button class="ci" data-vw="dir">Lado direito</button></div></div>
     <div class="rv" style="--d:3"><span class="caps">Detalhe · <span id="secName">Proteínas</span></span>
-      <div class="vgrid d3" id="dtSeg"><button class="ci" data-dt="testeira">Testeira</button><button class="ci" data-dt="regua">Régua</button><button class="ci" data-dt="stopper">Stopper</button></div>
+      <div class="vgrid" id="dtSeg"><button class="ci" data-dt="testeira">Testeira</button><button class="ci" data-dt="regua">Réguas</button></div>
       <div class="vgrid" id="scSeg" style="margin-top:8px"></div></div>
-    <p class="files rv" style="--d:4"><b>Arquivos prontos:</b> cena editável no MODO, FBX e USDZ para ver em realidade aumentada.</p>
+    <p class="files rv" style="--d:4"><b>Arquivos prontos:</b> cena editável no MODO, FBX e USDZ para realidade aumentada, e o executivo de produção (R01).</p>
   </div>
  </section>
  <!-- ============ 06 · PILOTO E ESCALA · ondas ============ -->
  <section class="slide t-terra s6" data-t="Piloto e escala">
   <svg class="pat" style="left:0;top:0;width:100%;height:100%;opacity:.07"><rect width="100%" height="100%" fill="url(#petG)"/></svg>
-  <div class="sx eyebrow">16 · Validar antes de escalar</div>
+  <div class="sx eyebrow">14 · Validar antes de escalar</div>
   <div class="rip rv" style="--d:1">
     <button class="rc c3 ci" data-onda="2"><span class="rl" style="top:30px"><b>Onda 3</b><span>Expansão</span></span></button>
     <button class="rc c2 ci" data-onda="1"><span class="rl" style="top:26px"><b>Onda 2</b><span>Representativas</span></span></button>
@@ -1019,7 +1018,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
  <!-- ============ 07 · ENTREGÁVEIS · produtos na prateleira, serviços em tíquetes ============ -->
  <section class="slide t-mata s8" data-t="Entregáveis">
   <svg class="pat" style="left:0;top:0;width:100%;height:150px;opacity:.14"><rect width="100%" height="100%" fill="url(#petG)"/></svg>
-  <div class="sx eyebrow">17 · O que você recebe</div>
+  <div class="sx eyebrow">15 · O que você recebe</div>
   <div class="title rv"><h2 class="h">O que você leva:<br><b>9 produtos + 6 serviços</b></h2></div>
   <div class="glabel rv" style="--d:1"><span class="caps">Produtos · ficam com a rede · clique para abrir</span></div>
   <div class="gondola rv" style="--d:2" id="gondola"></div>
@@ -1029,7 +1028,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
  <!-- ============ 08 · INVESTIMENTO · etiqueta de preço + cupom ============ -->
  <section class="slide t-amber s9" data-t="Investimento">
   <svg class="pat" style="left:0;top:0;width:100%;height:100%;opacity:.07"><rect width="100%" height="100%" fill="url(#petT)"/></svg>
-  <div class="sx eyebrow">18 · Investimento</div>
+  <div class="sx eyebrow">16 · Investimento</div>
   <h2 class="h s9h rv">Um sistema para <b>a rede inteira</b></h2>
   <div class="tag9 rv" style="--d:1">
     <span class="hole"></span>
@@ -1039,13 +1038,13 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
     <div class="facts"><span>1 loja piloto</span><span>10 etapas em 7 fases</span><span>Janela limitada de suporte</span></div>
     <div class="bar"><span>Divina Terra × 75LAB</span><span>Um ativo da rede</span></div>
   </div>
-  <div class="s9btn rv" style="--d:3"><button class="btn ci" data-go="18">Ver o próximo passo <svg><use href="#i-arr"/></svg></button></div>
+  <div class="s9btn rv" style="--d:3"><button class="btn ci" data-go="16">Ver o próximo passo <svg><use href="#i-arr"/></svg></button></div>
   <div class="rcpt rv" style="--d:2">
     <div class="rh"><b>Divina Navegação</b><span>Divina Terra × 75LAB</span></div>
     <div class="dash"></div>
     <div class="rs">Você leva</div>
-    <button class="rl2 ci" data-go="16" data-pick="p0"><span>9 produtos que ficam com a rede</span><i class="ld"></i><em>ver <svg><use href="#i-arr"/></svg></em></button>
-    <button class="rl2 ci" data-go="16" data-pick="s0"><span>6 serviços conduzidos pela 75LAB</span><i class="ld"></i><em>ver <svg><use href="#i-arr"/></svg></em></button>
+    <button class="rl2 ci" data-go="14" data-pick="p0"><span>9 produtos que ficam com a rede</span><i class="ld"></i><em>ver <svg><use href="#i-arr"/></svg></em></button>
+    <button class="rl2 ci" data-go="14" data-pick="s0"><span>6 serviços conduzidos pela 75LAB</span><i class="ld"></i><em>ver <svg><use href="#i-arr"/></svg></em></button>
     <div class="rl2"><span>Implantação assistida na loja piloto</span><i class="ld"></i><em><svg><use href="#i-ok"/></svg></em></div>
     <div class="rl2"><span>Janela limitada de suporte</span><i class="ld"></i><em><svg><use href="#i-ok"/></svg></em></div>
     <div class="dash"></div>
@@ -1068,7 +1067,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
  <!-- ============ 09 · FECHO · manifesto + caminho para começar ============ -->
  <section class="slide t-terra s10" data-t="Próximo passo">
   <svg class="pat" style="left:0;top:0;width:100%;height:100%;opacity:.08"><rect width="100%" height="100%" fill="url(#petG)"/></svg>
-  <div class="sx eyebrow">19 · O próximo passo</div>
+  <div class="sx eyebrow">17 · O próximo passo</div>
   <div class="man rv">
     <h2 class="h">O sucesso é a loja funcionar<br><b>sem depender de nós</b></h2>
     <p class="lead">Um novo gerente ou colaborador entende a organização, aplica as regras e resolve situações reais com os materiais entregues.</p>
@@ -1093,7 +1092,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
     <em>Métricas comerciais só numa fase posterior, com baseline e método de medição adequados.</em>
   </div>
   <div class="btns10 rv" style="--d:4">
-    <button class="btn ci" data-go="17">Rever o investimento <svg><use href="#i-arr"/></svg></button>
+    <button class="btn ci" data-go="15">Rever o investimento <svg><use href="#i-arr"/></svg></button>
     <button class="btn alt ci" data-go="0">Voltar ao início</button>
     <button class="btn alt ci" id="pdf">Baixar PDF <svg><use href="#i-print"/></svg></button>
   </div>
@@ -1109,7 +1108,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
      <div class="nav">
        <button class="ixb ci" data-ix>Índice</button>
        <button class="nb ci" data-prev aria-label="Anterior"><svg><use href="#i-l"/></svg></button>
-       <span class="cnt" id="cnt">01 / 19</span>
+       <span class="cnt" id="cnt">01 / 17</span>
        <button class="nb ci" data-next aria-label="Próxima"><svg><use href="#i-arr"/></svg></button>
      </div>
    </div>
@@ -1195,7 +1194,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
     s4:{i:'i-grow',  n:'Rollout e governança', l:['Plano de implantação em ondas','Papéis da franqueadora e do franqueado','Fluxo de novos SKUs e versionamento']},
     s5:{i:'i-cycle', n:'Janela de suporte', l:['Período e canal definidos','Dúvidas de leitura de planograma e de categoria','Apoio na aplicação das regras e dos materiais']}
   };
-  var ACTS = [['Começo',0,1],['Meio',2,4],['Sinalização · v2',5,14],['Fim',15,18]];
+  var ACTS = [['Começo',0,1],['Meio',2,4],['Sinalização · v2',5,12],['Fim',13,16]];
 
   /* ================= 01 · ÓRBITA ================= */
   (function(){
@@ -1446,7 +1445,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
     slides[i].querySelectorAll('.rv').forEach(restart);
     setTimeout(function(){ old.classList.remove('prev'); lock = false; }, 640);
     paint();
-    if(i === 17) countUp();
+    if(i === 15) countUp();
   }
   function next(){ go(i + 1); } function prev(){ go(i - 1); }
   var st = parseInt((location.hash || '').slice(1), 10); if(st >= 1 && st <= N) i = st - 1; slides[i].classList.add('act'); paint();
@@ -1543,7 +1542,7 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
   cmp.addEventListener('pointercancel', function(){ dragging = false; });
 
   /* ---- 11 · visualizador 3D ---- */
-  var SEC = {'proteinas-calma':[['proteinas','Proteínas'],['calma-foco','Calma & Foco']], 'chas-granel':[['chas','Chás'],['granel','Granel']]};
+  var SEC = {'proteinas-calma':[['proteinas','Proteínas'],['calma-foco','Calma & Foco']], 'chas-emporio':[['chas','Chás'],['emporio','Empório']]};
   var ver = 'proteinas-calma', vw = 'esq', sec = 'proteinas';
   function paintSec(){
     $('scSeg').innerHTML = SEC[ver].map(function(s){ return '<button class="ci' + (s[0] === sec ? ' on' : '') + '" data-sc="' + s[0] + '">' + s[1] + '</button>'; }).join('');
@@ -1573,12 +1572,20 @@ html.shot .slide{transition:none!important}html.shot .rv{animation:none!importan
     if(t.hasAttribute('data-ver')){ ver = t.getAttribute('data-ver'); on($('verSeg'), t); sec = SEC[ver][0][0]; paintSec(); return show3d(); }
     if(t.hasAttribute('data-vw')){ vw = t.getAttribute('data-vw'); return show3d(); }
     if(t.hasAttribute('data-dt')){ vw = t.getAttribute('data-dt'); return show3d(); }
-    if(t.hasAttribute('data-sc')){ sec = t.getAttribute('data-sc'); paintSec(); if(['testeira','regua','stopper'].indexOf(vw) < 0) vw = 'testeira'; return show3d(); }
+    if(t.hasAttribute('data-sc')){ sec = t.getAttribute('data-sc'); paintSec(); if(['testeira','regua'].indexOf(vw) < 0) vw = 'testeira'; return show3d(); }
   });
   cmp.addEventListener('touchstart', function(e){ e.stopPropagation(); }, {passive:true});
+  var DETR = {"performance": "proteinas", "bem-estar": "calma-foco", "dia-a-dia": "chas", "emporio": "emporio"};
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-rw]'); if(!b) return;
+    var w = b.getAttribute('data-rw'); on($('segR'), b);
+    document.querySelectorAll('.rwp').forEach(function(p){ p.classList.toggle('on', p.getAttribute('data-rwp') === w); });
+    swap($('r3d'), 'img/det-regua-' + DETR[w] + '.jpg');
+  });
   /* pré-carrega as trocas */
-  ['proteinas','calma-foco','chas','granel'].forEach(function(a){ ['img/testeira-' + a + '.jpg','img/testeira-aberta-' + a + '.png','img/det-testeira-' + a + '.jpg','img/det-regua-' + a + '.jpg','img/det-stopper-' + a + '.jpg'].forEach(function(s){ (new Image()).src = s; }); });
-  ['proteinas-calma','chas-granel'].forEach(function(v){ ['frontal','dp','esq','dir'].forEach(function(w){ (new Image()).src = 'img/3d-' + v + '-' + w + '.jpg'; }); });
+  ['proteinas','calma-foco','chas','granel'].forEach(function(a){ ['img/testeira-' + a + '.jpg','img/testeira-aberta-' + a + '.png'].forEach(function(s){ (new Image()).src = s; }); });
+  ['proteinas','calma-foco','chas','emporio'].forEach(function(a){ ['img/det-testeira-' + a + '.jpg','img/det-regua-' + a + '.jpg'].forEach(function(s){ (new Image()).src = s; }); });
+  ['proteinas-calma','chas-emporio'].forEach(function(v){ ['frontal','dp','esq','dir'].forEach(function(w){ (new Image()).src = 'img/3d-' + v + '-' + w + '.jpg'; }); });
 })();
 
 </script>
